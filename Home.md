@@ -4,8 +4,10 @@ https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/w
 
 
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My topic subtitle](#my-topic-subtitle)
+1. [My Topic Title](#Heading-1)
+2. [How it works](#how-it-works)
+3. [How to install](#how-to-install)
+4. [Diagnostic](#diagnostic)
 
 
 # My Topic Title
@@ -36,17 +38,19 @@ Tables in the wiki:
 ![image](https://github.com/JordanStanchev/Getting-Started-as-User-Assistance-Developer/blob/master/rufous-5111260_640.jpg)
 
 <div align="left">
-      <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+      <a href="https://www.youtube.com/watch?v=mIYzp5rcTvU">
+         <img src="https://img.youtube.com/vi/mIYzp5rcTvU/0.jpg" style="width:100%;">
       </a>
 </div>
 
 ## Heading 2
 
-### Heading 3
+### How it works
 
-#### Heading 4
+### How to install
 
-##### Heading 5
+### Diagnostic
 
 Welcome to the Portfolio wiki!
+
+[esagapov@gmail.com](mailto:esagapov@gmail.com)
